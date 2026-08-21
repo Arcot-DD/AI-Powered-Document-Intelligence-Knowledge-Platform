@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: document-intelligence
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.documentintelligence: INFO
